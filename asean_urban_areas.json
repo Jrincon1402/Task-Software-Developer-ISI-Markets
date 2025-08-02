@@ -1,0 +1,181 @@
+{
+  "timestamp": "2025-08-02T12:17:48.952539",
+  "data": {
+    "Indonesia": {
+      "cities": [
+        {
+          "name": "Jakarta",
+          "population": 31673824,
+          "area": 7076.3,
+          "population_density": 4476.04
+        },
+        {
+          "name": "Surabaya",
+          "population": 9924509,
+          "area": 6310.0,
+          "population_density": 1572.82
+        },
+        {
+          "name": "Bandung",
+          "population": 8790308,
+          "area": 3500.3,
+          "population_density": 2511.3
+        },
+        {
+          "name": "Semarang",
+          "population": 6009982,
+          "area": 4795.9,
+          "population_density": 1253.15
+        },
+        {
+          "name": "Medan",
+          "population": 4756863,
+          "area": 3189.2,
+          "population_density": 1491.55
+        },
+        {
+          "name": "Makassar",
+          "population": 2725951,
+          "area": 2666.6,
+          "population_density": 1022.26
+        },
+        {
+          "name": "Palembang",
+          "population": 2634501,
+          "area": 9886.6,
+          "population_density": 266.47
+        },
+        {
+          "name": "Yogyakarta",
+          "population": 2485163,
+          "area": 1118.2,
+          "population_density": 2222.47
+        }
+      ],
+      "total_population": 69001101,
+      "total_area": 38543.1,
+      "population_density": 1790.23
+    },
+    "Philippines": {
+      "cities": [
+        {
+          "name": "Manila",
+          "population": 28250517,
+          "area": 7967.98,
+          "population_density": 3545.51
+        },
+        {
+          "name": "Davao",
+          "population": 3339284,
+          "area": 6492.8,
+          "population_density": 514.31
+        },
+        {
+          "name": "Cebu",
+          "population": 3165799,
+          "area": 1062.8,
+          "population_density": 2978.73
+        }
+      ],
+      "total_population": 34755600,
+      "total_area": 15523.579999999998,
+      "population_density": 2238.89
+    },
+    "Vietnam": {
+      "cities": [
+        {
+          "name": "Ho Chi Minh City",
+          "population": 21281639,
+          "area": 30595.0,
+          "population_density": 695.59
+        },
+        {
+          "name": "Hanoi",
+          "population": 19980000,
+          "area": 24314.7,
+          "population_density": 821.73
+        },
+        {
+          "name": "Da Nang",
+          "population": 5622814,
+          "area": 26640.3,
+          "population_density": 211.06
+        }
+      ],
+      "total_population": 46884453,
+      "total_area": 81550.0,
+      "population_density": 574.92
+    },
+    "Thailand": {
+      "cities": [
+        {
+          "name": "Bangkok",
+          "population": 10696258,
+          "area": 7700.0,
+          "population_density": 1389.12
+        }
+      ],
+      "total_population": 10696258,
+      "total_area": 7700.0,
+      "population_density": 1389.12
+    },
+    "Malaysia": {
+      "cities": [
+        {
+          "name": "Kuala Lumpur",
+          "population": 8455029,
+          "area": 8347.0,
+          "population_density": 1012.94
+        },
+        {
+          "name": "George Town",
+          "population": 2843344,
+          "area": 3764.3,
+          "population_density": 755.34
+        }
+      ],
+      "total_population": 11298373,
+      "total_area": 12111.3,
+      "population_density": 932.88
+    },
+    "Myanmar": {
+      "cities": [
+        {
+          "name": "Yangon",
+          "population": 7360703,
+          "area": 10276.7,
+          "population_density": 716.25
+        }
+      ],
+      "total_population": 7360703,
+      "total_area": 10276.7,
+      "population_density": 716.25
+    },
+    "Singapore": {
+      "cities": [
+        {
+          "name": "Singapore",
+          "population": 5685807,
+          "area": 734.3,
+          "population_density": 7743.17
+        }
+      ],
+      "total_population": 5685807,
+      "total_area": 734.3,
+      "population_density": 7743.17
+    },
+    "Cambodia": {
+      "cities": [
+        {
+          "name": "Phnom Penh",
+          "population": 2506123,
+          "area": 679.0,
+          "population_density": 3690.9
+        }
+      ],
+      "total_population": 2506123,
+      "total_area": 679.0,
+      "population_density": 3690.9
+    }
+  }
+}
